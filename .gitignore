@@ -1,5 +1,5 @@
 # File: .gitignore
-# Purpose: Exclude secrets, local environments, generated databases, and transient outputs.
+# Purpose: Exclude secrets, local environments, generated databases, and transient outputs during git based sync's.
 # Maintainer: sunshine-engineer
 # Modified: 2026-10-23
 

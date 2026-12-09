@@ -1,5 +1,5 @@
 # File: .dockerignore
-# Purpose: Allow only required runtime inputs into the reviewer build context.
+# Purpose: Ignores temporary files during docker based sync's .
 # Maintainer: sunshine-engineer
 # Modified: 2026-10-23
 
