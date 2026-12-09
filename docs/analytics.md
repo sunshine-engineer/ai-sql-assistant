@@ -2,15 +2,12 @@
 
 # Analytics workflow and evaluation
 
-Outline: data and definitions, query inspection, recovery and follow-ups,
-evaluation, trace privacy, and verification boundaries.
-
 For operator setup, configuration, recovery and ownership, start with the
 [current handover guide](HANDOVER.md).
 
 ## Data and business contract
 
-All data is synthetic. `python -m assistant.demo --output data/retail-v1.db`
+`python -m assistant.demo --output data/retail-v1.db`
 creates a deterministic SQLite fixture without overwriting existing files.
 It contains 12 customers, 7 products, 144 orders, 288 items, split refund events,
 12 monthly category targets and 288 item-grain sales facts. Orders cover
